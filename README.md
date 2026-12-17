@@ -30,6 +30,8 @@ streams per IP, 2,000 characters per message, 700 answer tokens.
 
 Docker image from `Dockerfile` (Next standalone output on `node:24-alpine`), compose service
 `my-next-js-page` on the external `caddy_internal` network, port 3000, health at `/api/health`.
-The API key comes from `.env.unbottled` (`UNBOTTLED_API_KEY=...`).
+The API key comes from `.env.unbottled` (`UNBOTTLED_API_KEY=...`). The compose file runs a prebuilt
+image: build locally (`docker build -t max-site:latest .`), then `docker save max-site:latest | ssh host docker load`
+and `docker compose up -d` in the deploy directory. Nothing is built on the server.
 
 License: MIT + GPL-3.0 for the framework core under `src/vibe/` (see `LICENSE*`).

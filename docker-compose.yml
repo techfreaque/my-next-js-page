@@ -1,21 +1,23 @@
+# Runs the prebuilt image (build it with `docker build -t max-site:latest .`).
+# Service, container name, network, port and health path match the old site,
+# so the Caddy upstream `my-next-js-page:3000` keeps working unchanged.
 services:
-  max-site:
-    build:
-      context: .
-      dockerfile: Dockerfile
+  my-next-js-page:
+    image: ${MAX_SITE_IMAGE:-max-site:latest}
     container_name: my-next-js-page
     restart: unless-stopped
     networks:
       - caddy_internal
     env_file:
-      - path: .env
+      # UNBOTTLED_API_KEY=... (mode 600, never committed)
+      - path: .env.unbottled
         required: false
     environment:
       - NODE_ENV=production
       - PORT=3000
       - NEXT_TELEMETRY_DISABLED=1
     healthcheck:
-      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      test: ["CMD", "wget", "-q", "-T", "2", "-O", "/dev/null", "http://127.0.0.1:3000/api/health"]
       interval: 30s
       timeout: 3s
       start_period: 10s

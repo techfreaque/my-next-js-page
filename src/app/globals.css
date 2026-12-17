@@ -1,0 +1,177 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@source "..";
+@source not "../**/i18n/**";
+
+@custom-variant dark (&:where(html.dark, html.dark *));
+
+@theme {
+  --font-sans:
+    "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  --font-mono:
+    ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--card));
+  --color-popover-foreground: hsl(var(--card-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-success: hsl(var(--success));
+  --color-success-foreground: hsl(var(--primary-foreground));
+  --color-warning: hsl(var(--warning));
+  --color-warning-foreground: hsl(var(--foreground));
+  --color-info: hsl(var(--primary));
+  --color-info-foreground: hsl(var(--primary-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--border));
+  --color-ring: hsl(var(--primary));
+  --color-signal: hsl(var(--signal));
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 220 15% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 10%;
+    --primary: 220 15% 12%;
+    --primary-foreground: 40 20% 97%;
+    --secondary: 40 12% 92%;
+    --secondary-foreground: 220 15% 12%;
+    --muted: 40 12% 92%;
+    --muted-foreground: 220 8% 38%;
+    --accent: 40 14% 90%;
+    --accent-foreground: 220 15% 10%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 55% 32%;
+    --warning: 38 90% 50%;
+    --border: 40 10% 86%;
+    /* The one loud color: links, focus, highlights. */
+    --signal: 16 88% 48%;
+    --radius: 0.875rem;
+    color-scheme: light;
+  }
+
+  .dark {
+    --background: 225 14% 6%;
+    --foreground: 40 15% 93%;
+    --card: 225 12% 9%;
+    --card-foreground: 40 15% 93%;
+    --primary: 40 15% 93%;
+    --primary-foreground: 225 14% 7%;
+    --secondary: 225 10% 14%;
+    --secondary-foreground: 40 15% 93%;
+    --muted: 225 10% 14%;
+    --muted-foreground: 225 6% 64%;
+    --accent: 225 10% 16%;
+    --accent-foreground: 40 15% 93%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 45% 50%;
+    --warning: 38 90% 60%;
+    --border: 225 9% 18%;
+    --signal: 18 95% 62%;
+    color-scheme: dark;
+  }
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: hsl(var(--signal) / 0.25);
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--signal));
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Chat answers: compact, readable Markdown. */
+  .prose-chat {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+  }
+  .prose-chat > * + * {
+    margin-top: 0.6em;
+  }
+  .prose-chat ul {
+    list-style: disc;
+    padding-left: 1.25em;
+  }
+  .prose-chat ol {
+    list-style: decimal;
+    padding-left: 1.25em;
+  }
+  .prose-chat li + li {
+    margin-top: 0.25em;
+  }
+  .prose-chat a {
+    color: hsl(var(--signal));
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose-chat strong {
+    font-weight: 650;
+  }
+  .prose-chat code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    padding: 0.1em 0.35em;
+    border-radius: 0.35em;
+    background: hsl(var(--muted));
+  }
+  .prose-chat pre {
+    overflow-x: auto;
+    padding: 0.75em 1em;
+    border-radius: 0.6em;
+    background: hsl(var(--muted));
+  }
+  .prose-chat pre code {
+    padding: 0;
+    background: none;
+  }
+}

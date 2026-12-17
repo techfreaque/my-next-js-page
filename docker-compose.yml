@@ -1,0 +1,26 @@
+services:
+  max-site:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: my-next-js-page
+    restart: unless-stopped
+    networks:
+      - caddy_internal
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - NEXT_TELEMETRY_DISABLED=1
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
+      interval: 30s
+      timeout: 3s
+      start_period: 10s
+      retries: 3
+
+networks:
+  caddy_internal:
+    external: true

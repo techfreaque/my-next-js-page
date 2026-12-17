@@ -1,0 +1,13 @@
+next-vibe and unbottled.ai
+Copyright Marcus Brandstätter
+
+The next-vibe framework core under src/vibe/ is licensed under the GNU
+General Public License, version 3 only (GPL-3.0-only). The full text is in
+src/vibe/LICENSE and LICENSE-GPL-3.0.
+
+The rest of the repository, including the unbottled.ai application, is
+licensed under the MIT License. The full text is in LICENSE-MIT.
+
+Separately licensed material retains its existing license notices.
+
+SPDX-License-Identifier: MIT AND GPL-3.0-only

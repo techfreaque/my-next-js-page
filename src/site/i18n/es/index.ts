@@ -172,7 +172,29 @@ export const translations: typeof enTranslations = {
     stop: "Detener",
     newChat: "Nuevo chat",
     deleteChat: "Borrar este chat",
-    savedChats: "Chats guardados",
+    chats: "Chats",
+    showChats: "Ver chats",
+    hideChats: "Cerrar la lista",
+    noChats: "Aquí aparecen tus chats. Se quedan en este navegador.",
+    assistantName: "Asistente del sitio",
+    greeting: "Hola, respondo preguntas sobre Max.",
+    greetingBody:
+      "Su trabajo en pcvisit, next-vibe, unbottled.ai y su trayectoria. Elige una pregunta o haz la tuya.",
+    thinking: "Pensando",
+    thoughtFor: "Pensó {{seconds}} s",
+    copy: "Copiar",
+    copied: "Copiado",
+    retry: "Reintentar",
+    edit: "Editar",
+    save: "Enviar de nuevo",
+    cancel: "Cancelar",
+    stopped: "Detenido.",
+    stoppedEmpty: "Detenido antes de que empezara la respuesta.",
+    cutOff:
+      "La respuesta llegó al límite de longitud. Pide el resto en otro mensaje.",
+    interrupted:
+      "La conexión se cortó a mitad de la respuesta. Inténtalo de nuevo.",
+    composerHint: "Intro envía, Mayús+Intro añade una línea",
     untitled: "Nuevo chat",
     you: "Tú",
     assistant: "Asistente",
@@ -191,6 +213,7 @@ export const translations: typeof enTranslations = {
         "Fueron muchas preguntas en poco tiempo. Vuelve a intentarlo en unos minutos.",
       busy: "Ahora mismo pregunta mucha gente a la vez. Vuelve a intentarlo en un minuto.",
       upstream: "Esta vez el asistente no pudo responder. Inténtalo de nuevo.",
+      stalled: "La respuesta dejó de llegar. Inténtalo de nuevo.",
     },
     endpoint: {
       title: "Preguntar al asistente del sitio",
@@ -203,7 +226,8 @@ export const translations: typeof enTranslations = {
       },
       success: {
         title: "Respuesta en streaming",
-        description: "La respuesta llega en fragmentos de texto plano.",
+        description:
+          "Un evento JSON por línea: razonamiento, texto de la respuesta y luego fin o error.",
       },
       errorTypes: {
         validation: {

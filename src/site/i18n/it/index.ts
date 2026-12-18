@@ -171,7 +171,28 @@ export const translations: typeof enTranslations = {
     stop: "Ferma",
     newChat: "Nuova chat",
     deleteChat: "Elimina questa chat",
-    savedChats: "Chat salvate",
+    chats: "Chat",
+    showChats: "Mostra le chat",
+    hideChats: "Chiudi l'elenco",
+    noChats: "Qui compaiono le tue chat. Restano in questo browser.",
+    assistantName: "Assistente del sito",
+    greeting: "Ciao, rispondo alle domande su Max.",
+    greetingBody:
+      "Il suo lavoro in pcvisit, next-vibe, unbottled.ai e il suo percorso. Scegli una domanda o fai la tua.",
+    thinking: "Sta pensando",
+    thoughtFor: "Ha pensato {{seconds}} s",
+    copy: "Copia",
+    copied: "Copiato",
+    retry: "Riprova",
+    edit: "Modifica",
+    save: "Invia di nuovo",
+    cancel: "Annulla",
+    stopped: "Interrotto.",
+    stoppedEmpty: "Interrotto prima che arrivasse la risposta.",
+    cutOff:
+      "La risposta ha raggiunto il limite di lunghezza. Chiedi il resto con un nuovo messaggio.",
+    interrupted: "La connessione è caduta a metà risposta. Riprova.",
+    composerHint: "Invio per inviare, Maiusc+Invio per andare a capo",
     untitled: "Nuova chat",
     you: "Tu",
     assistant: "Assistente",
@@ -189,6 +210,7 @@ export const translations: typeof enTranslations = {
       rateLimited: "Tante domande in poco tempo. Riprova tra qualche minuto.",
       busy: "In questo momento lo stanno usando in tanti. Riprova tra un minuto.",
       upstream: "Stavolta l'assistente non è riuscito a rispondere. Riprova.",
+      stalled: "La risposta non arriva più. Riprova.",
     },
     endpoint: {
       title: "Chiedi all'assistente del sito",
@@ -200,7 +222,8 @@ export const translations: typeof enTranslations = {
       },
       success: {
         title: "Risposta in streaming",
-        description: "La risposta arriva a blocchi di testo semplice.",
+        description:
+          "Un evento JSON per riga: ragionamento, testo della risposta, poi fine o errore.",
       },
       errorTypes: {
         validation: {

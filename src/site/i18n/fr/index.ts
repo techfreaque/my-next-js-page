@@ -171,7 +171,29 @@ export const translations: typeof enTranslations = {
     stop: "Arrêter",
     newChat: "Nouvelle conversation",
     deleteChat: "Supprimer cette conversation",
-    savedChats: "Conversations enregistrées",
+    chats: "Conversations",
+    showChats: "Afficher les conversations",
+    hideChats: "Fermer la liste",
+    noChats:
+      "Tes conversations apparaissent ici. Elles restent dans ce navigateur.",
+    assistantName: "Assistant du site",
+    greeting: "Salut, je réponds aux questions sur Max.",
+    greetingBody:
+      "Son travail chez pcvisit, next-vibe, unbottled.ai et son parcours. Choisis une question ou pose la tienne.",
+    thinking: "Réflexion",
+    thoughtFor: "A réfléchi {{seconds}} s",
+    copy: "Copier",
+    copied: "Copié",
+    retry: "Réessayer",
+    edit: "Modifier",
+    save: "Renvoyer",
+    cancel: "Annuler",
+    stopped: "Arrêté.",
+    stoppedEmpty: "Arrêté avant le début de la réponse.",
+    cutOff:
+      "La réponse a atteint la limite de longueur. Demande la suite dans un nouveau message.",
+    interrupted: "La connexion a coupé en pleine réponse. Réessaie.",
+    composerHint: "Entrée pour envoyer, Maj+Entrée pour aller à la ligne",
     untitled: "Nouvelle conversation",
     you: "Toi",
     assistant: "Assistant",
@@ -190,6 +212,7 @@ export const translations: typeof enTranslations = {
         "Ça fait beaucoup de questions en peu de temps. Réessaie dans quelques minutes.",
       busy: "Beaucoup de monde pose des questions en ce moment. Réessaie dans une minute.",
       upstream: "L'assistant n'a pas pu répondre cette fois. Réessaie.",
+      stalled: "La réponse n'arrive plus. Réessaie.",
     },
     endpoint: {
       title: "Interroger l'assistant du site",
@@ -202,7 +225,8 @@ export const translations: typeof enTranslations = {
       },
       success: {
         title: "Réponse en streaming",
-        description: "La réponse arrive par fragments de texte brut.",
+        description:
+          "Un événement JSON par ligne : réflexion, texte de la réponse, puis fin ou erreur.",
       },
       errorTypes: {
         validation: {

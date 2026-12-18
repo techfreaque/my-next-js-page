@@ -171,7 +171,29 @@ export const translations: typeof enTranslations = {
     stop: "Zatrzymaj",
     newChat: "Nowy czat",
     deleteChat: "Usuń ten czat",
-    savedChats: "Zapisane czaty",
+    chats: "Czaty",
+    showChats: "Pokaż czaty",
+    hideChats: "Zamknij listę czatów",
+    noChats: "Tu pojawią się Twoje czaty. Zostają w tej przeglądarce.",
+    assistantName: "Asystent strony",
+    greeting: "Cześć, odpowiadam na pytania o Maxa.",
+    greetingBody:
+      "O jego pracy w pcvisit, next-vibe, unbottled.ai i dotychczasowej drodze. Wybierz pytanie albo zadaj własne.",
+    thinking: "Myśli",
+    thoughtFor: "Myślał {{seconds}} s",
+    copy: "Kopiuj",
+    copied: "Skopiowano",
+    retry: "Spróbuj ponownie",
+    edit: "Edytuj",
+    save: "Wyślij ponownie",
+    cancel: "Anuluj",
+    stopped: "Zatrzymano.",
+    stoppedEmpty: "Zatrzymano, zanim pojawiła się odpowiedź.",
+    cutOff:
+      "Odpowiedź doszła do limitu długości. Poproś o resztę w kolejnym pytaniu.",
+    interrupted:
+      "Połączenie urwało się w trakcie odpowiedzi. Spróbuj jeszcze raz.",
+    composerHint: "Enter wysyła, Shift+Enter dodaje nową linię",
     untitled: "Nowy czat",
     you: "Ty",
     assistant: "Asystent",
@@ -190,6 +212,7 @@ export const translations: typeof enTranslations = {
         "Sporo pytań w krótkim czasie. Spróbuj ponownie za kilka minut.",
       busy: "Właśnie pyta bardzo dużo osób naraz. Spróbuj za minutę.",
       upstream: "Tym razem nie udało się odpowiedzieć. Spróbuj jeszcze raz.",
+      stalled: "Odpowiedź przestała dochodzić. Spróbuj jeszcze raz.",
     },
     endpoint: {
       title: "Zapytaj asystenta strony",
@@ -201,7 +224,8 @@ export const translations: typeof enTranslations = {
       },
       success: {
         title: "Odpowiedź w trakcie strumieniowania",
-        description: "Odpowiedź przychodzi fragmentami zwykłego tekstu.",
+        description:
+          "Jedno zdarzenie JSON na linię: rozumowanie, tekst odpowiedzi, potem koniec albo błąd.",
       },
       errorTypes: {
         validation: {

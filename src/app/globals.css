@@ -157,21 +157,38 @@
   .prose-chat strong {
     font-weight: 650;
   }
-  .prose-chat code {
+  /* Inline code only: fenced blocks render through the chat's CodeBlock. */
+  .prose-chat :not(pre) > code {
     font-family: var(--font-mono);
     font-size: 0.85em;
     padding: 0.1em 0.35em;
     border-radius: 0.35em;
     background: hsl(var(--muted));
   }
-  .prose-chat pre {
-    overflow-x: auto;
-    padding: 0.75em 1em;
-    border-radius: 0.6em;
-    background: hsl(var(--muted));
+  .prose-chat h1,
+  .prose-chat h2,
+  .prose-chat h3,
+  .prose-chat h4 {
+    font-weight: 650;
+    line-height: 1.3;
+    margin-top: 1em;
   }
-  .prose-chat pre code {
-    padding: 0;
-    background: none;
+  .prose-chat h1 {
+    font-size: 1.25em;
+  }
+  .prose-chat h2 {
+    font-size: 1.15em;
+  }
+  .prose-chat h3,
+  .prose-chat h4 {
+    font-size: 1.05em;
+  }
+  .prose-chat blockquote {
+    border-left: 3px solid hsl(var(--signal) / 0.5);
+    padding-left: 0.9em;
+    color: hsl(var(--muted-foreground));
+  }
+  .prose-chat hr {
+    border-color: hsl(var(--border));
   }
 }

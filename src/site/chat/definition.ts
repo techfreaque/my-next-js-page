@@ -14,7 +14,7 @@ const POST = createSlimEndpoint({
   description: "chat.endpoint.description",
   tags: ["chat.endpoint.tag"],
   requestSchema: chatRequestSchema,
-  // Plain text chunks of the answer.
+  // NDJSON chat events (see stream-protocol.ts), one per line.
   responseSchema: z.string(),
   streaming: true,
   errorTypes: {

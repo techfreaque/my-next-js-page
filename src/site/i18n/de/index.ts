@@ -172,7 +172,29 @@ export const translations: typeof enTranslations = {
     stop: "Stopp",
     newChat: "Neuer Chat",
     deleteChat: "Diesen Chat löschen",
-    savedChats: "Gespeicherte Chats",
+    chats: "Chats",
+    showChats: "Chats anzeigen",
+    hideChats: "Chatliste schließen",
+    noChats: "Hier landen deine Chats. Sie bleiben in diesem Browser.",
+    assistantName: "Website-Assistent",
+    greeting: "Hi, ich beantworte Fragen zu Max.",
+    greetingBody:
+      "Zu seiner Arbeit bei pcvisit, next-vibe, unbottled.ai und seinem Werdegang. Nimm eine Frage oder stell deine eigene.",
+    thinking: "Denkt nach",
+    thoughtFor: "{{seconds}} s nachgedacht",
+    copy: "Kopieren",
+    copied: "Kopiert",
+    retry: "Nochmal versuchen",
+    edit: "Bearbeiten",
+    save: "Neu senden",
+    cancel: "Abbrechen",
+    stopped: "Abgebrochen.",
+    stoppedEmpty: "Abgebrochen, bevor die Antwort kam.",
+    cutOff:
+      "Die Antwort hat das Längenlimit erreicht. Frag einfach nach dem Rest.",
+    interrupted:
+      "Die Verbindung ist mitten in der Antwort abgerissen. Versuch es noch einmal.",
+    composerHint: "Enter sendet, Umschalt+Enter macht eine neue Zeile",
     untitled: "Neuer Chat",
     you: "Du",
     assistant: "Assistent",
@@ -191,6 +213,7 @@ export const translations: typeof enTranslations = {
         "Das waren viele Fragen in kurzer Zeit. Versuch es in ein paar Minuten noch einmal.",
       busy: "Gerade fragen sehr viele gleichzeitig. Versuch es in einer Minute noch einmal.",
       upstream: "Diesmal kam keine Antwort zustande. Versuch es noch einmal.",
+      stalled: "Die Antwort kommt nicht mehr an. Versuch es noch einmal.",
     },
     endpoint: {
       title: "Website-Assistenten fragen",
@@ -202,7 +225,8 @@ export const translations: typeof enTranslations = {
       },
       success: {
         title: "Antwort wird gestreamt",
-        description: "Die Antwort kommt in Textstücken.",
+        description:
+          "Ein JSON-Ereignis pro Zeile: Denkschritte, Antworttext, dann Ende oder Fehler.",
       },
       errorTypes: {
         validation: {

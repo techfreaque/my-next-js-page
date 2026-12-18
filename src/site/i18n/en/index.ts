@@ -169,7 +169,27 @@ export const translations = {
     stop: "Stop",
     newChat: "New chat",
     deleteChat: "Delete this chat",
-    savedChats: "Saved chats",
+    chats: "Chats",
+    showChats: "Show chats",
+    hideChats: "Close chat list",
+    noChats: "Your chats show up here. They stay in this browser.",
+    assistantName: "Site assistant",
+    greeting: "Hi, I answer questions about Max.",
+    greetingBody:
+      "His work at pcvisit, next-vibe, unbottled.ai and his path so far. Pick a question or ask your own.",
+    thinking: "Thinking",
+    thoughtFor: "Thought for {{seconds}} s",
+    copy: "Copy",
+    copied: "Copied",
+    retry: "Try again",
+    edit: "Edit",
+    save: "Send again",
+    cancel: "Cancel",
+    stopped: "Stopped.",
+    stoppedEmpty: "Stopped before the answer started.",
+    cutOff: "The answer hit the length limit. Ask for the rest in a follow up.",
+    interrupted: "The connection dropped mid answer. Try again.",
+    composerHint: "Enter sends, Shift+Enter adds a line",
     untitled: "New chat",
     you: "You",
     assistant: "Assistant",
@@ -188,6 +208,7 @@ export const translations = {
         "That was a lot of questions in a short time. Try again in a few minutes.",
       busy: "Many people are asking right now. Try again in a minute.",
       upstream: "The assistant could not answer this time. Try again.",
+      stalled: "The answer stopped arriving. Try again.",
     },
     endpoint: {
       title: "Ask the site assistant",
@@ -199,7 +220,8 @@ export const translations = {
       },
       success: {
         title: "Answer streaming",
-        description: "The answer arrives as plain text chunks.",
+        description:
+          "One JSON event per line: reasoning, answer text, then done or error.",
       },
       errorTypes: {
         validation: {
